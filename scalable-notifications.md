@@ -1,11 +1,5 @@
 # Delivering live quiz updates across QuizArena servers with Server-Sent Events and Redis
 
-**Working example:** this QuizArena repository.
-**Public repository URL and tested release:** add your published GitHub URL and immutable
-commit/tag permalink here before submission. The code is not published by this tutorial.
-**Prerequisites:** Docker Desktop/Compose v2, approximately 8-12 GB available RAM, a browser;
-Python 3 for the automated example. No Spring Boot is used.
-
 ## 1. The problem: connections belong to an instance
 
 A multiplayer quiz needs the server to tell players when a question starts, when a
